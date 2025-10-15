@@ -1,0 +1,128 @@
+{
+  "uz": {
+    "nav": {
+      "home": "Bosh sahifa",
+      "collections": "Kolleksiyalar",
+      "trending": "Trendda",
+      "about": "Biz haqimizda",
+      "contact": "Aloqa"
+    },
+    "hero": {
+      "title": "Eng so'nggi moda trendlari",
+      "subtitle": "2025 yilning eng ajoyib kiyim-kechak kolleksiyasi",
+      "cta": "Xarid qilish",
+      "explore": "Ko'rib chiqish"
+    },
+    "products": {
+      "title": "Trendda bo'lgan mahsulotlar",
+      "subtitle": "Eng mashhur va zamonaviy kiyimlar",
+      "discount": "chegirma",
+      "new": "Yangi"
+    },
+    "categories": {
+      "title": "Kategoriyalar",
+      "subtitle": "O'zingizga mos keladigan kategoriyani tanlang",
+      "men": "Erkaklar",
+      "women": "Ayollar",
+      "kids": "Bolalar",
+      "accessories": "Aksessuarlar"
+    },
+    "footer": {
+      "description": "Eng yaxshi kiyim-kechak brendlari bir joyda. Sifat va zamonaviylik kafolati.",
+      "company": "Kompaniya",
+      "about": "Biz haqimizda",
+      "careers": "Karyera",
+      "blog": "Blog",
+      "support": "Yordam",
+      "help": "Yordam markazi",
+      "shipping": "Yetkazib berish",
+      "returns": "Qaytarish",
+      "social": "Ijtimoiy tarmoqlar",
+      "rights": "Barcha huquqlar himoyalangan"
+    }
+  },
+  "ru": {
+    "nav": {
+      "home": "Главная",
+      "collections": "Коллекции",
+      "trending": "В тренде",
+      "about": "О нас",
+      "contact": "Контакты"
+    },
+    "hero": {
+      "title": "Последние модные тренды",
+      "subtitle": "Самая удивительная коллекция одежды 2025 года",
+      "cta": "Купить сейчас",
+      "explore": "Исследовать"
+    },
+    "products": {
+      "title": "Трендовые товары",
+      "subtitle": "Самая популярная и современная одежда",
+      "discount": "скидка",
+      "new": "Новинка"
+    },
+    "categories": {
+      "title": "Категории",
+      "subtitle": "Выберите категорию, которая вам подходит",
+      "men": "Мужчины",
+      "women": "Женщины",
+      "kids": "Дети",
+      "accessories": "Аксессуары"
+    },
+    "footer": {
+      "description": "Лучшие бренды одежды в одном месте. Гарантия качества и современности.",
+      "company": "Компания",
+      "about": "О нас",
+      "careers": "Карьера",
+      "blog": "Блог",
+      "support": "Поддержка",
+      "help": "Центр помощи",
+      "shipping": "Доставка",
+      "returns": "Возврат",
+      "social": "Социальные сети",
+      "rights": "Все права защищены"
+    }
+  },
+  "en": {
+    "nav": {
+      "home": "Home",
+      "collections": "Collections",
+      "trending": "Trending",
+      "about": "About Us",
+      "contact": "Contact"
+    },
+    "hero": {
+      "title": "Latest Fashion Trends",
+      "subtitle": "The most amazing clothing collection of 2025",
+      "cta": "Shop Now",
+      "explore": "Explore"
+    },
+    "products": {
+      "title": "Trending Products",
+      "subtitle": "Most popular and modern clothing",
+      "discount": "off",
+      "new": "New"
+    },
+    "categories": {
+      "title": "Categories",
+      "subtitle": "Choose the category that suits you",
+      "men": "Men",
+      "women": "Women",
+      "kids": "Kids",
+      "accessories": "Accessories"
+    },
+    "footer": {
+      "description": "The best clothing brands in one place. Quality and modernity guaranteed.",
+      "company": "Company",
+      "about": "About Us",
+      "careers": "Careers",
+      "blog": "Blog",
+      "support": "Support",
+      "help": "Help Center",
+      "shipping": "Shipping",
+      "returns": "Returns",
+      "social": "Social Media",
+      "rights": "All rights reserved"
+    }
+  }
+}
